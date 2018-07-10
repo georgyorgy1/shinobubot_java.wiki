@@ -31,7 +31,7 @@ Administrator Commands:
 !lcr <page number> - List custom commands. Pages start at 0. If the page number is left blank, it will return the contents of page 0.
 !dcr <id> - Removes a custom command. For owners and admins only.
 !setlogchannels <private channel> <public channel> - Set the moderation logging channels.
-!setloggedrole <role name> - Set which roles you want to log.
+!setloggedrole <role name> - Set which role you want to log.
 
 Owner Commands:
 !kill - kills the bot.
