@@ -5,6 +5,7 @@ Information Commands:
 !about - get information about the bot 
 !help - This help page
 !cmds - This page
+!invite - Get an invite link to the bot.
 
 General Commands:
 <any custom command> - Custom Commands
@@ -35,4 +36,6 @@ Owner Commands:
 !kill - kills the bot.
 !mindtrick <channel ID> <args> - This is not the command you are looking for.
 !changegame <args> - Changes the bot's presence message.
+
+Invite Shinobu to your server: https://discordapp.com/oauth2/authorize?client_id=382491524656529418&scope=bot&permissions=1073081543
 ```
