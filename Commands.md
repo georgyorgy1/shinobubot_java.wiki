@@ -27,7 +27,7 @@ Moderator Commands:
 !reason <reason> - Add reason to a moderation log entry.
 
 Administrator Commands:
-!acr <command name> | <response> - Add a custom command. Please see this link for embeds instructions: <link>
+!acr <command name> | <response> - Add a custom command. Please see this link for embeds instructions: https://github.com/georgyorgy1/shinobubot_java/wiki/Embed-Guide
 !lcr <page number> - List custom commands. Pages start at 0. If the page number is left blank, it will return the contents of page 0.
 !dcr <id> - Removes a custom command. For owners and admins only.
 !setlogchannels <private channel> <public channel> - Set the moderation logging channels.
