@@ -35,6 +35,7 @@ Administrator Commands:
 
 Owner Commands:
 !kill - kills the bot.
+!restart - restarts the bot.
 !mindtrick <channel ID> <args> - This is not the command you are looking for.
 !changegame <args> - Changes the bot's presence message.
 
