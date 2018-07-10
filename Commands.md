@@ -1,3 +1,4 @@
+```
 ShinobuBot
 
 Information Commands:
@@ -34,3 +35,4 @@ Owner Commands:
 !kill - kills the bot.
 !mindtrick <channel ID> <args> - This is not the command you are looking for.
 !changegame <args> - Changes the bot's presence message.
+```
